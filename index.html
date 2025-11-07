@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google meet small Section</title>
+    <!-- Tailwind cdn -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+</head>
+
+<body class="bg-[#1E1F23] flex items-center justify-center min-h-screen px-2">
+    <div class="w-full max-w-[360px] sm:max-w-[420px] bg-[#202124] rounded-2xl overflow-hidden shadow-2xl flex flex-col">
+        <!-- meet.google.com -->
+        <div class="flex justify-between items-center px-3 py-2 bg-[#2b2c2f] text-gray-400 text-sm">
+            <div class="flex items-center space-x-2">
+                <i class="fa-solid fa-sliders text-gray-200"></i>
+                <span class="text-gray-300">meet.google.com</span>
+            </div>
+            <div class="flex items-center space-x-3">
+                <i class="fa-solid fa-microphone text-gray-200 hover:text-gray-400 cursor-pointer"></i>
+                <i class="fa-solid fa-share-from-square text-gray-200 hover:text-gray-400 cursor-pointer"></i>
+                <i class="fa-solid fa-xmark text-gray-200 hover:text-gray-400 cursor-pointer"></i>
+            </div>
+        </div>
+
+        <!-- Abdullah Ibrahim Section -->
+        <div class="relative group flex justify-between items-center px-3 py-2 bg-[#2b2c2f] cursor-pointer">
+            <div class="flex items-center space-x-2">
+                <img src="https://i.postimg.cc/1z49br0L/Whats-App-Image-2025-03-31-at-20-06-45-fa93f07b.jpg" alt="image"
+                    class="rounded-full w-15 h-7">
+                <span class="text-xs sm:text-sm text-gray-200">Abdullah Ibrahim (You,Presenting)</span>
+            </div>
+            <i class="fa-solid fa-ellipsis-vertical text-gray-200 hover:text-gray-400"></i>
+            <!-- Tooltip -->
+            <div
+                class="absolute translate-x-1/2 bg-gray-800 text-white text-[11px] px-3 py-1 rounded-md opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                Abdullah Ibrahim -You are presenting..
+            </div>
+        </div>
+
+        <!-- Participant -->
+        <div class="flex flex-wrap justify-center gap-2 p-2">
+            <div
+                class="flex-1 min-w-[120px] bg-[#5E512E] rounded-xl border-2 border-yello-600 flex flex-col items-center justify-center py-3 relative hover:ring-4 hover:ring-yellow-400 transition-all duration-300">
+                <div class="w-16 h-16 rounded-full overflow-hidden border-full border-yello-500 mb-2">
+                    <img src="https://i.postimg.cc/6504XzRr/unnamed.webp" alt="image2"
+                        class="w-full h-full object-cover">
+                </div>
+                <p class="text-xs sm:text-sm font-medium text-white">Sraban Nadim....</p>
+            </div>
+
+            <div
+                class="flex-1 bg-[#3A4A63] rounded-xl border-2 border-blue-600 flex flex-col items-center justify-center py-3 relative hover:ring-4 hover:ring-blue-400 transition-all duration-300">
+                <div class="w-16 h-16 rounded-full overflow-hidden border-full border-yello-500 mb-2">
+                    <img src="https://i.postimg.cc/1z49br0L/Whats-App-Image-2025-03-31-at-20-06-45-fa93f07b.jpg"
+                        alt="image3" class="w-full h-full object-cover">
+                </div>
+                <p class="text-xs sm:text-sm font-medium text-white">Abdullah Ibra....</p>
+            </div>
+        </div>
+
+        <!-- Screen Share sections-->
+        <div class="relative bg-black h-[250px] sm:h-[350px] flex items-center justify-center">
+            <img src="https://i.postimg.cc/6pZrNCW7/Screenshot-496.png" alt="image4" class="w-full h-full object-cover">
+        </div>
+
+        <!-- Bottom sections -->
+        <div class="flex justify-center bg-[#2B2C2F] py-3  space-x-3 sm:space-x-4 text-white text-lg rounded-b-2xl flex-wrap">
+            <button class="bg-[#3C4043] p-3 rounded-full hover:bg-[#5F6368]">
+                <i class="fa-solid fa-microphone"></i>
+            </button>
+            <button class="bg-[#3C4043] p-3 rounded-full hover:bg-[#5F6368]">
+                <i class="fa-solid fa-video"></i>
+            </button>
+            <button class="bg-[#3C4043] p-3 rounded-full hover:bg-[#5F6368]">
+                <i class="fa-solid fa-hand"></i>
+            </button>
+            <button class="bg-[#3C4043] p-3 rounded-full hover:bg-[#5F6368]">
+                <i class="fa-solid fa-closed-captioning"></i>
+            </button>
+            <button class="bg-red-600 p-3 rounded-full hover:bg-red-700">
+                <i class="fa-solid fa-phone"></i>
+            </button>
+        </div>
+    </div>
+
+</body>
+
+</html>
